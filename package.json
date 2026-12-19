@@ -1,0 +1,28 @@
+{
+  "name": "spring-boot-migration-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency local stdio MCP server & CLI to audit Spring Boot 2.x to 3.x / Java 17 migrations (javax->jakarta, Security 6, Hibernate 6).",
+  "main": "index.js",
+  "bin": {
+    "spring-boot-migration-mcp": "index.js"
+  },
+  "scripts": {
+    "test": "node test.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "spring-boot",
+    "java-17",
+    "jakarta-ee",
+    "migration",
+    "upgrade",
+    "static-analysis"
+  ],
+  "author": "DeskWorks-AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qordjr2037-ctrl/spring-boot-migration-mcp.git"
+  }
+}

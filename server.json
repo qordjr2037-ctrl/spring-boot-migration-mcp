@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qordjr2037-ctrl/spring-boot-migration-mcp",
+  "title": "Spring Boot 2->3 Migration MCP (UpgradeIt)",
+  "description": "Local stdio MCP server to audit Spring Boot 2.x to 3.x and Java 17 migration blockers.",
+  "repository": {
+    "url": "https://github.com/qordjr2037-ctrl/spring-boot-migration-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/qordjr2037-ctrl/spring-boot-migration-mcp/releases/download/v1.0.0/spring-boot-migration-mcp-1.0.0.mcpb",
+      "fileSha256": "5be2e5b6e4bc72a21faa2b843e606c714ea4043ef4c7774fc4ef4e3c048dd6a5",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "manifest_version": "0.2",
+  "name": "spring-boot-migration-mcp",
+  "version": "1.0.0",
+  "description": "Audit Spring Boot 2.x to 3.x and Java 17 migrations across 12 breaking-change rules (javax->jakarta, Spring Security 6, Hibernate 6, pom/gradle).",
+  "author": {
+    "name": "DeskWorks-AI"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/index.js"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "audit_spring_boot_migration",
+      "description": "Audit Java, pom.xml, build.gradle, or application.yml/properties for 12 Spring Boot 2.x -> 3.x / Java 17 breaking changes."
+    },
+    {
+      "name": "estimate_migration_effort",
+      "description": "Audit multiple repository files and estimate Spring Boot 3.x migration readiness score (0-100), risk tier, and engineering hours."
+    }
+  ],
+  "license": "MIT"
+}
